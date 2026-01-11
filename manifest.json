@@ -1,0 +1,15 @@
+{
+  "name": "Fall & Budget Tracker",
+  "short_name": "FallTracker",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1f3a5f",
+  "theme_color": "#1f3a5f",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
